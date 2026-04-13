@@ -1,5 +1,4 @@
-
-        * {
+       * {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
@@ -170,11 +169,14 @@
         /* Responsivo */
         @media (max-width: 480px) {
             main {
+                font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+                background-color: white;
                 padding: 32px;
+                color: #000000;
             }
             
             h2 {
-                font-size: 1.5rem;
+                font-size: 2.0rem;
             }
         }
 
